@@ -1,0 +1,12 @@
+SYNTHETIC SAMPLE - Specification for a single-storey clinic, Block B
+
+1. Blockwork. External walls shall be built with 225 mm hollow sandcrete blocks.
+2. Walls. All external walls shall be 150 mm thick.
+3. Mortar. Mortar shall be of a suitable mix.
+4. Programme. The contract period is 16 weeks.
+5. Sequencing. Roofing starts in week 14 and takes 4 weeks.
+6. Excavation. Trenches 2.5 m deep may be left unsupported.
+7. Concrete. Ground floor slab concrete shall be grade C25/30.
+8. Electrical. All wiring shall be installed to the Engineer's approval.
+9. Plastering. Internal walls shall be plastered before conduits are chased into them.
+

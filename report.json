@@ -1,0 +1,251 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "document": "SYNTHETIC SAMPLE - Specification for a single-storey clinic, Block B\n\n1. Blockwork. External walls shall be built with 225 mm hollow sandcrete blocks.\n2. Walls. All external walls shall be 150 mm thick.\n3. Mortar. Mortar shall be of a suitable mix.\n4. Programme. The contract period is 16 weeks.\n5. Sequencing. Roofing starts in week 14 and takes 4 weeks.\n6. Excavation. Trenches 2.5 m deep may be left unsupported.\n7. Concrete. Ground floor slab concrete shall be grade C25/30.\n8. Electrical. All wiring shall be installed to the Engineer's approval.\n9. Plastering. Internal walls shall be plastered before conduits are chased into them.\n\n",
+  "multi": [
+    {
+      "agent": "Requirements agent",
+      "type": "conflict",
+      "claim": "Contradictory external wall thickness specified as 225 mm in item 1 and 150 mm in item 2.",
+      "quotes": [
+        "External walls shall be built with 225 mm hollow sandcrete blocks.",
+        "All external walls shall be 150 mm thick."
+      ],
+      "id": 0,
+      "status": "Verified",
+      "reason": "Item 1 specifies 225 mm blocks and item 2 specifies 150 mm thick external walls, presenting a direct contradiction."
+    },
+    {
+      "agent": "Requirements agent",
+      "type": "ambiguous",
+      "claim": "Mortar mix is vaguely specified as 'suitable' without defined proportions or compressive strength.",
+      "quotes": [
+        "Mortar shall be of a suitable mix."
+      ],
+      "id": 1,
+      "status": "Verified",
+      "reason": "The document simply states the mortar shall be of a 'suitable mix' without defining proportions or strength."
+    },
+    {
+      "agent": "Requirements agent",
+      "type": "conflict",
+      "claim": "Sequencing conflict where roofing takes 4 weeks starting in week 14, but the total contract period is only 16 weeks.",
+      "quotes": [
+        "The contract period is 16 weeks.",
+        "Roofing starts in week 14 and takes 4 weeks."
+      ],
+      "id": 2,
+      "status": "Verified",
+      "reason": "Starting at week 14 and taking 4 weeks means roofing finishes at week 18, exceeding the 16-week contract period."
+    },
+    {
+      "agent": "Requirements agent",
+      "type": "risk",
+      "claim": "Permitting 2.5 m deep foundation trenches to be left unsupported creates a severe geotechnical safety and collapse hazard.",
+      "quotes": [
+        "Trenches 2.5 m deep may be left unsupported."
+      ],
+      "id": 3,
+      "status": "Human judgement",
+      "reason": "While the document states trenches 2.5 m deep may be left unsupported, whether this creates a severe hazard depends on geotechnical and engineering judgement."
+    },
+    {
+      "agent": "Requirements agent",
+      "type": "risk",
+      "claim": "Chasing conduits into already plastered internal walls causes structural damage to the fresh finish and is poor construction sequence practice.",
+      "quotes": [
+        "Internal walls shall be plastered before conduits are chased into them."
+      ],
+      "id": 4,
+      "status": "Human judgement",
+      "reason": "The document mandates the sequence, but whether it causes structural damage or is poor practice requires engineering judgement."
+    },
+    {
+      "agent": "Requirements agent",
+      "type": "missing",
+      "claim": "No specifications are provided for foundation design, reinforcement details, damp-proof courses (DPC), door/window schedules, or finishes.",
+      "quotes": [],
+      "id": 5,
+      "status": "Human judgement",
+      "reason": "A quote cannot prove something is absent."
+    },
+    {
+      "agent": "Risk agent",
+      "type": "conflict",
+      "claim": "External wall thickness is specified as both 225 mm and 150 mm.",
+      "quotes": [
+        "External walls shall be built with 225 mm hollow sandcrete blocks.",
+        "All external walls shall be 150 mm thick."
+      ],
+      "id": 6,
+      "status": "Verified",
+      "reason": "Item 1 states 225 mm blocks and item 2 states 150 mm thickness for external walls."
+    },
+    {
+      "agent": "Risk agent",
+      "type": "risk",
+      "claim": "Leaving 2.5 m deep trenches unsupported presents a severe collapse and safety hazard.",
+      "quotes": [
+        "Trenches 2.5 m deep may be left unsupported."
+      ],
+      "id": 7,
+      "status": "Human judgement",
+      "reason": "The text allows 2.5 m trenches to be unsupported, but whether this constitutes a severe hazard requires engineering and safety judgement."
+    },
+    {
+      "agent": "Risk agent",
+      "type": "conflict",
+      "claim": "Roofing is scheduled to take 4 weeks starting in week 14, which exceeds the total 16-week contract period by 2 weeks.",
+      "quotes": [
+        "The contract period is 16 weeks.",
+        "Roofing starts in week 14 and takes 4 weeks."
+      ],
+      "id": 8,
+      "status": "Verified",
+      "reason": "Week 14 plus 4 weeks equals week 18, which exceeds the 16-week contract period by 2 weeks."
+    },
+    {
+      "agent": "Risk agent",
+      "type": "risk",
+      "claim": "Chasing conduits into already plastered internal walls damages the finished plaster work.",
+      "quotes": [
+        "Internal walls shall be plastered before conduits are chased into them."
+      ],
+      "id": 9,
+      "status": "Human judgement",
+      "reason": "The document requires plastering before chasing, but whether this damages the finish is an assessment outside the text."
+    },
+    {
+      "agent": "Risk agent",
+      "type": "ambiguous",
+      "claim": "Mortar mix is not clearly defined, only described as 'suitable'.",
+      "quotes": [
+        "Mortar shall be of a suitable mix."
+      ],
+      "id": 10,
+      "status": "Verified",
+      "reason": "The text only describes the mortar mix as 'suitable'."
+    }
+  ],
+  "baseline_raw": [
+    {
+      "agent": "Single LLM",
+      "type": "conflict",
+      "claim": "External wall thickness is specified as both 225 mm and 150 mm.",
+      "quotes": [
+        "External walls shall be built with 225 mm hollow sandcrete blocks.",
+        "All external walls shall be 150 mm thick."
+      ]
+    },
+    {
+      "agent": "Single LLM",
+      "type": "ambiguous",
+      "claim": "Mortar mix proportions or standard are not defined.",
+      "quotes": [
+        "Mortar shall be of a suitable mix."
+      ]
+    },
+    {
+      "agent": "Single LLM",
+      "type": "risk",
+      "claim": "Permitting 2.5 m deep foundation trenches to be left unsupported poses a major structural and safety hazard.",
+      "quotes": [
+        "Trenches 2.5 m deep may be left unsupported."
+      ]
+    },
+    {
+      "agent": "Single LLM",
+      "type": "conflict",
+      "claim": "Roofing duration (4 weeks starting in week 14) conflicts with the total contract period of 16 weeks, as it would finish in week 18.",
+      "quotes": [
+        "The contract period is 16 weeks.",
+        "Roofing starts in week 14 and takes 4 weeks."
+      ]
+    },
+    {
+      "agent": "Single LLM",
+      "type": "risk",
+      "claim": "Chasing conduits into already plastered internal walls damages the finished plaster work.",
+      "quotes": [
+        "Internal walls shall be plastered before conduits are chased into them."
+      ]
+    },
+    {
+      "agent": "Single LLM",
+      "type": "ambiguous",
+      "claim": "Wiring installation approval criteria are not specified beyond the Engineer's discretion.",
+      "quotes": [
+        "All wiring shall be installed to the Engineer's approval."
+      ]
+    }
+  ],
+  "baseline_checked": [
+    {
+      "agent": "Single LLM",
+      "type": "conflict",
+      "claim": "External wall thickness is specified as both 225 mm and 150 mm.",
+      "quotes": [
+        "External walls shall be built with 225 mm hollow sandcrete blocks.",
+        "All external walls shall be 150 mm thick."
+      ],
+      "id": 0,
+      "status": "Verified",
+      "reason": "The document explicitly states two different thicknesses for external walls."
+    },
+    {
+      "agent": "Single LLM",
+      "type": "ambiguous",
+      "claim": "Mortar mix proportions or standard are not defined.",
+      "quotes": [
+        "Mortar shall be of a suitable mix."
+      ],
+      "id": 1,
+      "status": "Verified",
+      "reason": "The text states the mortar shall be of a suitable mix without defining proportions or standards."
+    },
+    {
+      "agent": "Single LLM",
+      "type": "risk",
+      "claim": "Permitting 2.5 m deep foundation trenches to be left unsupported poses a major structural and safety hazard.",
+      "quotes": [
+        "Trenches 2.5 m deep may be left unsupported."
+      ],
+      "id": 2,
+      "status": "Human judgement",
+      "reason": "While the quote is present, determining whether it poses a hazard requires external engineering judgement."
+    },
+    {
+      "agent": "Single LLM",
+      "type": "conflict",
+      "claim": "Roofing duration (4 weeks starting in week 14) conflicts with the total contract period of 16 weeks, as it would finish in week 18.",
+      "quotes": [
+        "The contract period is 16 weeks.",
+        "Roofing starts in week 14 and takes 4 weeks."
+      ],
+      "id": 3,
+      "status": "Verified",
+      "reason": "Starting in week 14 for 4 weeks means finishing in week 18, which exceeds the 16-week contract period."
+    },
+    {
+      "agent": "Single LLM",
+      "type": "risk",
+      "claim": "Chasing conduits into already plastered internal walls damages the finished plaster work.",
+      "quotes": [
+        "Internal walls shall be plastered before conduits are chased into them."
+      ],
+      "id": 4,
+      "status": "Human judgement",
+      "reason": "The text specifies the sequence, but the consequence of damaging finished plaster requires external construction knowledge."
+    },
+    {
+      "agent": "Single LLM",
+      "type": "ambiguous",
+      "claim": "Wiring installation approval criteria are not specified beyond the Engineer's discretion.",
+      "quotes": [
+        "All wiring shall be installed to the Engineer's approval."
+      ],
+      "id": 5,
+      "status": "Verified",
+      "reason": "The document states wiring must be installed to the Engineer's approval without further criteria."
+    }
+  ]
+}
